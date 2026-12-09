@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-08",
+  "updated": "2026-12-09",
   "discount_pct": 0,
   "source": "Booking.com",
   "rooms": {
@@ -9,22 +9,19 @@
   },
   "nights": {
     "2026-12-09": {
-      "Standard Twin": null,
+      "Standard Twin": {
+        "ota_krw": 66264,
+        "left": null
+      },
       "Superior Twin": {
-        "ota_krw": 105430,
+        "ota_krw": 77312,
         "left": 1
       },
       "Deluxe Corner Twin": null,
-      "ECO Double": {
-        "ota_krw": 55229,
-        "left": 1
-      },
-      "Standard Double": {
-        "ota_krw": 74699,
-        "left": 1
-      },
+      "ECO Double": null,
+      "Standard Double": null,
       "Superior Double": {
-        "ota_krw": 67468,
+        "ota_krw": 67478,
         "left": 3
       },
       "Family Twin": {
@@ -32,7 +29,7 @@
         "left": 1
       },
       "Deluxe Family Twin": {
-        "ota_krw": 109560,
+        "ota_krw": 90565,
         "left": 1
       }
     },
@@ -42,7 +39,132 @@
         "left": null
       },
       "Superior Twin": {
-        "ota_krw": 87149,
+        "ota_krw": 87159,
+        "left": 1
+      },
+      "Deluxe Corner Twin": {
+        "ota_krw": 90369,
+        "left": 1
+      },
+      "ECO Double": null,
+      "Standard Double": null,
+      "Superior Double": {
+        "ota_krw": 77312,
+        "left": 1
+      },
+      "Family Twin": {
+        "ota_krw": 133610,
+        "left": 1
+      },
+      "Deluxe Family Twin": {
+        "ota_krw": 90565,
+        "left": 2
+      }
+    },
+    "2026-12-11": {
+      "Standard Twin": {
+        "ota_krw": 125307,
+        "left": null
+      },
+      "Superior Twin": null,
+      "Deluxe Corner Twin": null,
+      "ECO Double": null,
+      "Standard Double": null,
+      "Superior Double": {
+        "ota_krw": 126508,
+        "left": 1
+      },
+      "Family Twin": {
+        "ota_krw": 208850,
+        "left": 1
+      },
+      "Deluxe Family Twin": {
+        "ota_krw": 198804,
+        "left": 2
+      }
+    },
+    "2026-12-12": {
+      "Standard Twin": null,
+      "Superior Twin": {
+        "ota_krw": 184139,
+        "left": 1
+      },
+      "Deluxe Corner Twin": null,
+      "ECO Double": null,
+      "Standard Double": {
+        "ota_krw": 157845,
+        "left": 1
+      },
+      "Superior Double": {
+        "ota_krw": 184139,
+        "left": 2
+      },
+      "Family Twin": {
+        "ota_krw": 263062,
+        "left": 1
+      },
+      "Deluxe Family Twin": {
+        "ota_krw": 258442,
+        "left": 2
+      }
+    },
+    "2026-12-13": {
+      "Standard Twin": null,
+      "Superior Twin": {
+        "ota_krw": 77312,
+        "left": 1
+      },
+      "Deluxe Corner Twin": {
+        "ota_krw": 66264,
+        "left": 1
+      },
+      "ECO Double": null,
+      "Standard Double": {
+        "ota_krw": 74699,
+        "left": 1
+      },
+      "Superior Double": {
+        "ota_krw": 77312,
+        "left": 2
+      },
+      "Family Twin": null,
+      "Deluxe Family Twin": {
+        "ota_krw": 146971,
+        "left": 1
+      }
+    },
+    "2026-12-14": {
+      "Standard Twin": null,
+      "Superior Twin": null,
+      "Deluxe Corner Twin": {
+        "ota_krw": 90369,
+        "left": 1
+      },
+      "ECO Double": null,
+      "Standard Double": {
+        "ota_krw": 74699,
+        "left": 1
+      },
+      "Superior Double": {
+        "ota_krw": 77312,
+        "left": 3
+      },
+      "Family Twin": {
+        "ota_krw": 110444,
+        "left": 1
+      },
+      "Deluxe Family Twin": {
+        "ota_krw": 146971,
+        "left": 1
+      }
+    },
+    "2026-12-15": {
+      "Standard Twin": {
+        "ota_krw": 74699,
+        "left": null
+      },
+      "Superior Twin": {
+        "ota_krw": 77312,
         "left": 1
       },
       "Deluxe Corner Twin": {
@@ -55,186 +177,61 @@
         "left": 1
       },
       "Superior Double": {
-        "ota_krw": 77315,
-        "left": 2
+        "ota_krw": 77312,
+        "left": 3
       },
       "Family Twin": {
         "ota_krw": 133610,
         "left": 1
       },
-      "Deluxe Family Twin": {
-        "ota_krw": 90567,
-        "left": 2
-      }
-    },
-    "2026-12-11": {
-      "Standard Twin": null,
-      "Superior Twin": null,
-      "Deluxe Corner Twin": null,
-      "ECO Double": null,
-      "Standard Double": null,
-      "Superior Double": {
-        "ota_krw": 126510,
-        "left": 1
-      },
-      "Family Twin": {
-        "ota_krw": 208847,
-        "left": 1
-      },
-      "Deluxe Family Twin": {
-        "ota_krw": 198803,
-        "left": 2
-      }
-    },
-    "2026-12-12": {
-      "Standard Twin": null,
-      "Superior Twin": {
-        "ota_krw": 184144,
-        "left": 1
-      },
-      "Deluxe Corner Twin": null,
-      "ECO Double": null,
-      "Standard Double": {
-        "ota_krw": 157838,
-        "left": 1
-      },
-      "Superior Double": {
-        "ota_krw": 164464,
-        "left": 1
-      },
-      "Family Twin": {
-        "ota_krw": 263063,
-        "left": 1
-      },
-      "Deluxe Family Twin": {
-        "ota_krw": 258449,
-        "left": 2
-      }
-    },
-    "2026-12-13": {
-      "Standard Twin": null,
-      "Superior Twin": {
-        "ota_krw": 77315,
-        "left": 1
-      },
-      "Deluxe Corner Twin": {
-        "ota_krw": 66272,
-        "left": 1
-      },
-      "ECO Double": null,
-      "Standard Double": {
-        "ota_krw": 74699,
-        "left": 1
-      },
-      "Superior Double": {
-        "ota_krw": 77315,
-        "left": 1
-      },
-      "Family Twin": null,
-      "Deluxe Family Twin": {
-        "ota_krw": 146971,
-        "left": 1
-      }
-    },
-    "2026-12-14": {
-      "Standard Twin": null,
-      "Superior Twin": null,
-      "Deluxe Corner Twin": null,
-      "ECO Double": null,
-      "Standard Double": {
-        "ota_krw": 74699,
-        "left": 1
-      },
-      "Superior Double": {
-        "ota_krw": 77315,
-        "left": 3
-      },
-      "Family Twin": {
-        "ota_krw": 110444,
-        "left": 1
-      },
-      "Deluxe Family Twin": {
-        "ota_krw": 121488,
-        "left": 1
-      }
-    },
-    "2026-12-15": {
-      "Standard Twin": null,
-      "Superior Twin": {
-        "ota_krw": 77315,
-        "left": 1
-      },
-      "Deluxe Corner Twin": null,
-      "ECO Double": null,
-      "Standard Double": {
-        "ota_krw": 74699,
-        "left": 1
-      },
-      "Superior Double": {
-        "ota_krw": 77315,
-        "left": 3
-      },
-      "Family Twin": {
-        "ota_krw": 110444,
-        "left": 1
-      },
-      "Deluxe Family Twin": {
-        "ota_krw": 146971,
-        "left": 1
-      }
+      "Deluxe Family Twin": null
     },
     "2026-12-16": {
       "Standard Twin": null,
       "Superior Twin": {
-        "ota_krw": 77000,
+        "ota_krw": 77312,
         "left": 1
       },
       "Deluxe Corner Twin": {
-        "ota_krw": 65996,
+        "ota_krw": 66264,
         "left": 1
       },
       "ECO Double": null,
       "Standard Double": null,
       "Superior Double": {
-        "ota_krw": 77000,
+        "ota_krw": 77312,
         "left": 2
       },
       "Family Twin": {
         "ota_krw": 133610,
         "left": 1
       },
-      "Deluxe Family Twin": {
-        "ota_krw": 146971,
-        "left": 1
-      }
+      "Deluxe Family Twin": null
     },
     "2026-12-17": {
       "Standard Twin": null,
       "Superior Twin": {
-        "ota_krw": 95155,
+        "ota_krw": 95158,
         "left": 1
       },
       "Deluxe Corner Twin": {
-        "ota_krw": 81561,
+        "ota_krw": 81563,
         "left": 1
       },
       "ECO Double": null,
       "Standard Double": {
-        "ota_krw": 91947,
+        "ota_krw": 91938,
         "left": 1
       },
       "Superior Double": {
-        "ota_krw": 95155,
+        "ota_krw": 95158,
         "left": 3
       },
       "Family Twin": {
         "ota_krw": 160976,
         "left": 1
       },
-      "Deluxe Family Twin": {
-        "ota_krw": 177073,
-        "left": 1
-      }
+      "Deluxe Family Twin": null
     },
     "2026-12-18": {
       "Standard Twin": null,
@@ -247,11 +244,11 @@
         "left": 2
       },
       "ECO Double": {
-        "ota_krw": 144586,
+        "ota_krw": 144592,
         "left": 1
       },
       "Standard Double": {
-        "ota_krw": 194267,
+        "ota_krw": 194264,
         "left": 1
       },
       "Superior Double": {
@@ -262,25 +259,22 @@
         "ota_krw": 342439,
         "left": 1
       },
-      "Deluxe Family Twin": {
-        "ota_krw": 376683,
-        "left": 1
-      }
+      "Deluxe Family Twin": null
     },
     "2026-12-19": {
       "Standard Twin": null,
       "Superior Twin": {
-        "ota_krw": 226647,
+        "ota_krw": 226643,
         "left": 1
       },
       "Deluxe Corner Twin": {
-        "ota_krw": 194267,
+        "ota_krw": 194264,
         "left": 2
       },
       "ECO Double": null,
       "Standard Double": null,
       "Superior Double": {
-        "ota_krw": 226647,
+        "ota_krw": 226643,
         "left": 4
       },
       "Family Twin": null,
@@ -292,20 +286,20 @@
     "2026-12-20": {
       "Standard Twin": null,
       "Superior Twin": {
-        "ota_krw": 95155,
+        "ota_krw": 95158,
         "left": 1
       },
       "Deluxe Corner Twin": {
-        "ota_krw": 81561,
+        "ota_krw": 81563,
         "left": 1
       },
       "ECO Double": null,
       "Standard Double": {
-        "ota_krw": 91947,
+        "ota_krw": 91938,
         "left": 1
       },
       "Superior Double": {
-        "ota_krw": 95155,
+        "ota_krw": 95158,
         "left": 3
       },
       "Family Twin": {
@@ -328,11 +322,11 @@
         "left": 1
       },
       "ECO Double": {
-        "ota_krw": 67692,
+        "ota_krw": 67967,
         "left": 1
       },
       "Standard Double": {
-        "ota_krw": 81233,
+        "ota_krw": 81563,
         "left": 1
       },
       "Superior Double": {
@@ -356,15 +350,15 @@
         "left": 1
       },
       "ECO Double": {
-        "ota_krw": 128521,
+        "ota_krw": 128515,
         "left": 1
       },
       "Standard Double": {
-        "ota_krw": 111220,
+        "ota_krw": 111223,
         "left": 1
       },
       "Superior Double": {
-        "ota_krw": 129757,
+        "ota_krw": 129756,
         "left": 3
       },
       "Family Twin": {
