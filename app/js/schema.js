@@ -25,7 +25,6 @@ export const ROOM_CODES = [
  * @property {string} name
  * @property {string} timezone
  * @property {string} currency
- * @property {number} roomCount
  * @property {string} checkIn       "15:00"
  * @property {string} checkInUntil  "22:00"
  * @property {string} checkOut      "11:00"

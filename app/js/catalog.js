@@ -6,7 +6,6 @@ export const PROPERTY = {
   name: 'melo stay',
   timezone: 'Asia/Seoul',
   currency: 'KRW',
-  roomCount: 24,
   checkIn: '15:00',
   checkInUntil: '22:00',
   checkOut: '11:00',

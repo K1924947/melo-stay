@@ -70,7 +70,7 @@ The owner stats treat Friday and Saturday nights as the weekend. A night is sold
 
 | Thing | Meaning |
 | --- | --- |
-| Property | The hostel: timezone `Asia/Seoul`, currency KRW, 24 private rooms, check-in 15:00–22:00, check-out 11:00, contact and OTA links. |
+| Property | The hostel: timezone `Asia/Seoul`, currency KRW, all private rooms, check-in 15:00–22:00, check-out 11:00, contact and OTA links. |
 | RoomType | One of the eight types. `id` is the short website id (`str`, `suptr`, …). `code` is the `prices.json` name. `capacity` is 4 for the two family types and 2 for the others, matching the website. |
 | NightRate | One type on one stay-night. `amount` is the Booking.com figure or `null`. `known: false` means the date is outside the feed. `available` is true only when `known` and `amount` is a number. `unitsLeft` is the `left` count. `enquireOnly` is the room-level flag. |
 | Enquiry | A direct question from the guest app. v1 sends it by email. It is not a booking. The owner Later tab does not list them yet. |

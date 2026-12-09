@@ -2,7 +2,7 @@
   "id": "/app/",
   "name": "melo stay",
   "short_name": "melo stay",
-  "description": "A quiet stay in Jongno-gu, Seoul. 24 private rooms.",
+  "description": "A quiet stay in Jongno-gu, Seoul. All private rooms.",
   "start_url": "/app/",
   "scope": "/app/",
   "display": "standalone",
