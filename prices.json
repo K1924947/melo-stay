@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-19",
+  "updated": "2026-12-20",
   "discount_pct": 0,
   "source": "Booking.com",
   "rooms": {
@@ -28,7 +28,10 @@
       }
     },
     "2026-12-21": {
-      "Standard Twin": null,
+      "Standard Twin": {
+        "ota_krw": 68951,
+        "left": null
+      },
       "Superior Twin": {
         "ota_krw": 80451,
         "left": 1
@@ -51,7 +54,7 @@
       "Superior Twin": null,
       "Deluxe Corner Twin": null,
       "ECO Double": {
-        "ota_krw": 57463,
+        "ota_krw": 50970,
         "left": 1
       },
       "Standard Double": {
@@ -60,10 +63,10 @@
       },
       "Superior Double": {
         "ota_krw": 71361,
-        "left": 1
+        "left": 3
       },
       "Family Twin": {
-        "ota_krw": 101953,
+        "ota_krw": 133610,
         "left": 1
       },
       "Deluxe Family Twin": {
@@ -75,24 +78,27 @@
       "Standard Twin": null,
       "Superior Twin": null,
       "Deluxe Corner Twin": {
-        "ota_krw": 90369,
+        "ota_krw": 80166,
         "left": 1
       },
       "ECO Double": {
-        "ota_krw": 57463,
+        "ota_krw": 50970,
         "left": 1
       },
       "Standard Double": {
-        "ota_krw": 68951,
+        "ota_krw": 61172,
         "left": 1
       },
-      "Superior Double": null,
+      "Superior Double": {
+        "ota_krw": 71361,
+        "left": 2
+      },
       "Family Twin": {
-        "ota_krw": 114927,
+        "ota_krw": 133610,
         "left": 1
       },
       "Deluxe Family Twin": {
-        "ota_krw": 165676,
+        "ota_krw": 146971,
         "left": 1
       }
     },
@@ -125,7 +131,7 @@
       "Standard Twin": null,
       "Superior Twin": null,
       "Deluxe Corner Twin": {
-        "ota_krw": 415405,
+        "ota_krw": 254689,
         "left": 1
       },
       "ECO Double": null,
@@ -136,7 +142,7 @@
       },
       "Family Twin": null,
       "Deluxe Family Twin": {
-        "ota_krw": 409848,
+        "ota_krw": 466937,
         "left": 1
       }
     },
@@ -147,15 +153,15 @@
         "left": 1
       },
       "Deluxe Corner Twin": {
-        "ota_krw": 415405,
+        "ota_krw": 333781,
         "left": 1
       },
       "ECO Double": {
-        "ota_krw": 264141,
+        "ota_krw": 212248,
         "left": 1
       },
       "Standard Double": {
-        "ota_krw": 192406,
+        "ota_krw": 207977,
         "left": 1
       },
       "Superior Double": {
@@ -163,11 +169,11 @@
         "left": 1
       },
       "Family Twin": {
-        "ota_krw": 372588,
+        "ota_krw": 488283,
         "left": 1
       },
       "Deluxe Family Twin": {
-        "ota_krw": 537111,
+        "ota_krw": 611933,
         "left": 1
       }
     },
